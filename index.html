@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clipperr – Turn your gameplay into short vertical clips</title>
+<meta name="description" content="Clipperr is a desktop tool that turns your own gameplay recordings into short vertical clips with subtitles and sends them to your own TikTok account as drafts.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="rahmen">
+    <a class="marke" href="index.html"><img src="icon-512.png" alt="Clipperr icon">Clipperr</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#tiktok">TikTok integration</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="held">
+  <div class="rahmen">
+    <div>
+      <h1>Turn your gameplay into short vertical clips</h1>
+      <p>Clipperr finds the best moments in your own gaming recordings, cuts them into vertical 9:16 clips with
+        subtitles and sends them to your own TikTok account as drafts, so you only have to review and post.</p>
+      <div class="knoepfe">
+        <a class="knopf weiss" href="#how-it-works">See how it works</a>
+        <a class="knopf rand" href="#tiktok">TikTok integration</a>
+      </div>
+    </div>
+    <img src="icon-512.png" alt="Clipperr app icon">
+  </div>
+</div>
+
+<section id="features">
+  <div class="rahmen">
+    <h2>Features</h2>
+    <p class="unter">Everything runs locally on your own Windows PC. No account, no cloud processing, no upload of
+      your recordings to third-party servers.</p>
+    <div class="raster">
+      <div class="karte"><div class="sym">🎬</div><h3>Automatic highlights</h3>
+        <p>Detects exciting moments in long recordings from loudness, speech and on-screen action and cuts them into clips.</p></div>
+      <div class="karte"><div class="sym">📱</div><h3>Vertical 9:16 format</h3>
+        <p>Converts landscape gameplay into vertical video, optionally with the facecam placed above the game.</p></div>
+      <div class="karte"><div class="sym">💬</div><h3>Subtitles</h3>
+        <p>Generates word-by-word captions with an on-device speech recognition model, so viewers can follow without sound.</p></div>
+      <div class="karte"><div class="sym">✂️</div><h3>Editor</h3>
+        <p>Change the hook text, trim start and end, fix captions, adjust music and volume, then re-render the clip.</p></div>
+      <div class="karte"><div class="sym">🏆</div><h3>Top 3 compilations</h3>
+        <p>Combine three short clips into a countdown video (#3 → #2 → #1) with numbered transitions and an end card.</p></div>
+      <div class="karte"><div class="sym">📤</div><h3>Send to TikTok as draft</h3>
+        <p>Sends finished clips to your own TikTok inbox through TikTok's official Content Posting API. You decide what gets posted.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how-it-works" class="grau">
+  <div class="rahmen">
+    <h2>How it works</h2>
+    <p class="unter">From a long recording to a ready-to-post clip in four steps.</p>
+    <div class="schritte">
+      <div class="schritt"><h3>Add recordings</h3><p>Drag your own gameplay recordings (MP4, MKV, MOV) into the app, or a stream you have permission to clip.</p></div>
+      <div class="schritt"><h3>Clips are created</h3><p>Clipperr picks the highlights and renders vertical clips with subtitles on your PC.</p></div>
+      <div class="schritt"><h3>Review &amp; edit</h3><p>Watch every clip, adjust text, trim or music in the editor, or discard it.</p></div>
+      <div class="schritt"><h3>Send to TikTok</h3><p>With one click a clip is sent to your TikTok inbox as a draft. You add the caption and post it in the TikTok app.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tiktok">
+  <div class="rahmen">
+    <h2>TikTok integration</h2>
+    <p class="unter">Clipperr connects to TikTok only to upload clips that you created yourself to your own account.</p>
+    <div class="zwei">
+      <div class="karte">
+        <h3>What the app does</h3>
+        <ul class="haken">
+          <li>Sign in with TikTok (Login Kit) to connect your own account.</li>
+          <li>Show which account is connected (display name and avatar, <code>user.info.basic</code>).</li>
+          <li>Upload a clip to your TikTok inbox as a draft (<code>video.upload</code>).</li>
+          <li>Nothing is posted publicly without you opening TikTok and posting it yourself.</li>
+        </ul>
+      </div>
+      <div class="karte">
+        <h3>What the app does not do</h3>
+        <ul class="haken">
+          <li>It does not read your messages, followers, comments or watch history.</li>
+          <li>It does not access other users' data.</li>
+          <li>It does not sell or share any data and has no ads or tracking.</li>
+          <li>Access tokens are stored only on your own PC; you can revoke access in TikTok at any time.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="klein" style="margin-top:18px">Details: <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a>.
+      Clipperr is an independent tool and is not affiliated with or endorsed by TikTok.</p>
+  </div>
+</section>
+
+<section id="faq" class="grau">
+  <div class="rahmen">
+    <h2>FAQ</h2>
+    <details><summary>Who can use Clipperr?</summary>
+      <p>Clipperr is a desktop tool for creators who want to publish clips of their own gameplay. It is currently used privately by its developer and is not offered for download or sale.</p></details>
+    <details><summary>Do I need an account?</summary>
+      <p>No. The app has no user accounts and no login. You only sign in with TikTok when you want to send clips to your own TikTok account.</p></details>
+    <details><summary>Where are my videos processed?</summary>
+      <p>Entirely on your own PC. Recordings and clips are never uploaded anywhere except to your own TikTok account when you choose to send them.</p></details>
+    <details><summary>Which content may be uploaded?</summary>
+      <p>Only content you own or have permission to use, such as your own gameplay recordings or clips from streamers who gave permission. You are responsible for following TikTok's Community Guidelines.</p></details>
+    <details><summary>How do I disconnect TikTok?</summary>
+      <p>Click “Trennen” (Disconnect) next to the connected account in the app, or remove Clipperr in the TikTok app under Settings and privacy → Security → Apps and services.</p></details>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="rahmen">
+    <h2>Contact</h2>
+    <p class="unter">Questions, feedback or data requests: <a href="mailto:gta@denyu.de">gta@denyu.de</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="rahmen">
+    <a class="marke" href="index.html"><img src="icon-512.png" alt="">Clipperr</a>
+    <div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:gta@denyu.de">Contact</a></div>
+    <div>© 2026 Clipperr</div>
+  </div>
+</footer>
+</body>
+</html>
